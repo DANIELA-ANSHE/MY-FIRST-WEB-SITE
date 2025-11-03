@@ -1,0 +1,169 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  /* Header */
+  header {
+    background-color: #0066cc;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav ul li a {
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+  }
+  
+  nav ul li a.active,
+  nav ul li a:hover {
+    background-color: #004080;
+  }
+  
+  /* Hero Section */
+  .hero {
+    /* background: url */
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+  }
+  
+  .hero-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 2rem;
+    border-radius: 10px;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Buttons */
+  .btn,
+  .btn-secondary {
+    background-color: green;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  
+  .btn:hover,
+  .btn-secondary:hover {
+    background-color: green;
+  }
+  
+  .btn-secondary {
+    background-color: #005bb5;
+    display: inline-block;
+    margin-top: 1rem;
+  }
+  
+  /* Section Styles */
+  main section {
+    padding: 4rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+  }
+  
+  /* About Section */
+  .about {
+    background-color: #e6f0ff;
+    border-radius: 10px;
+  }
+  
+  /* Services Preview */
+  .service-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .card {
+    flex: 1;
+    min-width: 250px;
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card h3 {
+    color: #0066cc;
+  }
+  
+  /* Testimonials */
+  .testimonials {
+    background-color: #f0f4f8;
+    border-radius: 10px;
+  }
+  
+  .testimonial-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .testimonial {
+    background-color: white;
+    padding: 1rem 1.5rem;
+    border-left: 5px solid #0066cc;
+    border-radius: 5px;
+  }
+  
+  /* CTA Section */
+  .cta {
+    text-align: center;
+    background-color: #0066cc;
+    color: white;
+    border-radius: 10px;
+  }
+  
+  .cta p {
+    margin-bottom: 2rem;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: gray;
+    font-size: 0.9rem;
+  }
+  

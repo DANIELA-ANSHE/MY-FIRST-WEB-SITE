@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register|ELISTER HEALTHCARE PLATFORM</title>
+    
+    <link rel="stylesheet" href="CSS\register.css">
+    
+</head>
+<body class="bg-wheat">
+    <header>
+        <div class="logo">ELISTER HEALTH CARE</div>
+         <div class="logo2">
+      <img src="ASSETS\logo.jpg" width="100px" height="" alt="">
+    </div>
+        <nav>
+        <a href="Index.html">Home Page</a>
+        <a href="About.html">About Us</a>
+        <a href="Services.html">Our Services</a>
+        <a href="Doctors.html">Our Doctors</a>
+        <a href="Appointment.html">Appointment</a>
+        <a href="Contact.html">Contact Us</a>
+         <a href="Register.html">Register</a>
+        <a href="Login.html">Login</a>
+        <a href="logout.html">Logout</a>
+        </nav>
+    </header>
+
+  <main class="register-section">
+    <div class="register-box">
+      <h2>Create a New Account</h2>
+      <form action="register.php" method="POST">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required="">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required="">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required="">
+
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" required="">
+
+        <!-- Wrap the button in an anchor tag -->
+        <a href="index.html">
+          <button type="button">Register</button>
+        </a>
+        <div>
+         <p class="login-link">Already have an account? <a href="login.html">Login here</a></p>
+         </div>
+     
+         </form>
+         </div>
+         </main>
+
+        
+       
+ 
+
+  <footer>
+    <p>© 2025 ELISTER HEALTH CARE. All rights reserved.</p>
+  </footer>
+
+
+</div>
+</body>
+</html>

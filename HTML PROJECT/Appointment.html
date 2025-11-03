@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | ELISTER HEALTHCARE PLATFORM</title>
+    <link rel="stylesheet" href="CSS/appointment.css">
+</head>
+<body>
+    <header>
+    <div class="logo">ELISTER HEALTHCARE PLATFORM</div>
+     <div class="logo2">
+      <img src="ASSETS\logo.jpg" width="100px" height="" alt="">
+    </div>
+    <nav>
+     <a href="Index.html">Home Page</a>
+        <a href="About.html">About Us</a>
+        <a href="Services.html">Our Services</a>
+        <a href="Doctors.html">Our Doctors</a>
+        <a href="Appointment.html">Appointment</a>
+        <a href="Contact.html">Contact Us</a>
+         <a href="Register.html">Register</a>
+        <a href="Login.html">Login</a>
+        <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="appointment-section">
+      <h1>Book an Appointment</h1>
+      <p>Fill in the form below to schedule a consultation with our doctors.</p>
+
+      <form action="submit_appointment.php" method="POST" class="appointment-form">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required="">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required="">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required="">
+
+        <label for="department">Select Department</label>
+        <select id="department" name="department" required="">
+          <option value="" selected="selected">-- Select --</option>
+          <option value="general">General Medicine</option>
+          <option value="pediatrics">Pediatrics</option>
+          <option value="gynecology">Gynecology</option>
+          <option value="mental-health">Mental Health</option>
+          <option value="dental">Dental</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="date" required="">
+
+        <label for="message">Describe Your Issue</label>
+        <textarea id="message" name="message" rows="5" placeholder="Briefly describe your concern..."></textarea>
+
+        <button type="submit">Submit Appointment</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ELISTER HEALTHCARE  PLATFORM. All rights reserved.</p>
+  </footer>
+
+
+
+</body>
+</html>
